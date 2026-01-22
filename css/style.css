@@ -1,0 +1,810 @@
+/* GOOGLE FONNTS */
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* NAVBAR CSS SECTION */
+
+/* .contenar-fluid
+{
+
+width: 100%;
+padding: 1rem;
+background-color: var(--dark);
+color: var( --ex-light-gray);
+}  */
+.logo a{
+    text-decoration: none;
+    color: var(--ex-light-gray);
+}
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center ;
+    padding: 0.5rem;
+}
+nav ul
+{
+    display: flex;
+    list-style: none;
+}
+nav ul li a{
+    display: block;
+    color: var(--ex-light-gray);
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+}
+nav ul li a:hover 
+{
+color:var(--orange)
+}
+.contact-button
+{
+    background-color: var(--danger);
+    border-radius: 1rem;
+    color: var(--ex-light-gray);
+    transition: all 0.5s ease;
+}
+.contact-button:hover
+{
+    background-color: var(--ex-light-gray);
+    color: var(--danger);
+}
+.social-links a
+{
+ text-decoration: none;
+ color: var(--ex-light-gray);
+}
+/* NAVBAR CSS SECTION */
+
+.slider-wrapper {
+    width: 100%;
+    height: 80vh;
+      background-image: url("../assets/2.jpg");
+      background-repeat: no-repeat;
+    /* border: 3px solid red; */
+   
+}
+
+.slider-content-body
+{
+    background-color: rgba(111, 122, 146, 0.2);
+    width: 100%;
+    height: 100%;
+}
+.slider-content-body
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.slider-header
+{
+    width: 35%;
+    font-size: 1.3rem;
+    text-align: center;
+    color: var(--ex-light-gray);
+    margin-bottom: 2rem;
+}
+.slider-header p span
+{
+    color: var(--danger);
+}
+.slider-body
+{
+    display: flex;
+    /* border: 2px solid red; */
+    width: 50%;
+    height: 3rem;
+    justify-content: center;
+    align-items: center;
+     margin-bottom: 3rem;
+}
+.slider-body input
+{
+    width: 90%;
+    height: 100%;
+    font-size: 1.3em;
+    padding: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 0;
+    outline: 0;
+    border-left: 5px solid var(--danger);
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.slider-body button
+{
+    width: 10%;
+    height: 100%;
+    font-size: 1.3em;
+    border: 0;
+    outline: 0;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    background-color: var(--danger);
+    color: var(--ex-light-gray);
+}
+.slider-footer
+{
+    width: 60%;
+    height: 10rem;
+
+}
+.slider-footer ul 
+{
+   list-style: none;
+   display: flex;
+   flex-wrap: wrap;
+   flex-direction: column;
+   height: 100%;
+   color: var(--ex-light-gray);
+}
+.slider-footer ul  li
+{
+    margin-bottom: 1rem;
+}
+.slider-footer ul  li a
+{
+color: var(--ex-light-gray);
+text-decoration: none;
+font-weight: bold;
+}
+.slider-footer ul  li small
+{
+    color: var(--danger);
+}
+
+
+@media  screen and (max-width: 992px) 
+{
+
+.slider-footer
+    {
+       
+        width: 80%;
+        height: 15rem;
+    }  
+ 
+
+.slider-header
+    {
+        width: 45%;
+    }
+}
+
+@media screen and (max-width: 766px)
+{
+.slider-header
+    {
+        width: 55%;
+    }
+
+ .slider-body
+    {
+        width: 70%;
+    }   
+}
+@media screen and (max-width: 560px)
+{
+    .slider-header
+    {
+        width: 80%;
+    }
+    .slider-footer
+    {
+       
+        width: 60%;
+        height: auto;
+    } 
+
+}
+/* SLIDER-WRAPPER CSS */
+
+/* CONTENT WRAPPER CSS SECTION */
+.content-main-wrapper
+{
+    /* border: 3px solid red; */
+    margin: 1.5rem 0;
+    display: flex;
+    justify-content: space-between;
+}
+.content-cards
+{
+    width: 75%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    /* border: 2px solid green; */
+}
+.content-card
+{
+    /* border: 3px solid magenta; */
+    width: 15rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border-top: 4px solid var(--danger);
+    margin-bottom: 2rem;
+    transition: all 0.5s ease;
+  
+}
+.content-card:hover
+{
+    transform: translateY(15px) ;
+}
+.content-card a
+{
+    text-decoration: none;
+    color: var(--danger);
+}
+.content-card h4
+{
+    margin-bottom: 0.5rem;
+}
+.content-card .content-thambnail img
+{
+    width: 100%;
+    margin: 1rem 0;
+}
+.content-card p:nth-of-type(2)
+{
+    padding-bottom: 1rem;
+    font-size: 0.9rem;
+}
+.content-info
+{
+    padding-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    border-top: 2px solid var( --light-gray);
+
+}
+
+.pagination
+{
+    /* border: 2px solid red; */
+    min-width: 100%;
+    text-align: center;
+}
+
+.pagination button
+{
+    border: 0;
+    outline: 0;
+    padding: 0.5rem 1rem;
+    background-color: var(--dark);
+    color: var(--ex-light-gray);
+}
+
+.sidebar
+{
+    width: 22%;
+    /* border: 2px solid black; */
+}
+
+.sidebar header
+{
+    background-color: var(--danger);
+    padding: 0.2rem 0.5rem;
+    display: inline-block;
+    border-radius: 2rem;
+    color: var(--ex-light-gray);
+}
+.sidebar-card
+{
+    margin: 1rem 0;
+    background-color: white;
+}
+
+.sidebar-card img
+{
+    width: 100%;
+    box-shadow: 1px 1px 6px gray;
+    /* transition: all 0.5s ease; */
+}
+/* .sidebar-card img:hover
+{
+    transform: translateY(10px);
+} */
+
+.conntent-sidecard
+{
+    display: flex;
+    background-color: white;
+    padding: 1rem;
+    box-shadow: 1px 1px 5px gray;
+    transition: all 0.5s ease;
+    /* border: 2px solid red;
+    min-width: 15rem; */
+}
+/* This is the sidebar media qiury */
+@media screen and (max-width: 1335px)
+{
+    .sidebar
+    {
+        width: 30%;
+    }
+}
+
+@media screen and (max-width: 1040px)
+{
+    .sidebar
+    {
+        width: 35%;
+    }
+}
+@media screen and (max-width: 930px)
+{
+    .sidebar
+    {
+        width: 40%;
+    }
+}
+@media screen and (max-width: 843px)
+{
+    .sidebar
+    {
+        width: 45%;
+    }
+    .content-cards
+    {
+        width: 50%;
+    }
+}
+@media screen and (max-width: 670px)
+{
+    .sidebar
+    {
+        width: 55%;
+    }
+    .content-cards
+    {
+        width: 55%;
+    }
+}
+@media screen and (max-width: 585px)
+{
+    .sidebar
+    {
+        width: 75%;
+    }
+    .content-cards
+    {
+        width: 65%;
+    }
+}
+@media screen and (max-width: 570px)
+{
+    .sidebar
+    {
+        width: 80%;
+    }
+    .content-cards
+    {
+        width: 75%;
+    }
+}
+@media screen and (max-width: 560px)
+{
+    .sidebar
+    {
+        width: 100%;
+    }
+    .content-cards
+    {
+        width: 100%;
+    }
+}@media screen and (max-width: 535px)
+{
+    .sidebar
+    {
+        width: 110%;
+        height: fixed;
+    }
+    .content-cards
+    {
+        width: 100%;
+    }
+}
+/* This is the sidebar media qiury */
+@media screen and (max-width: 550px)
+{
+   .content-cards
+    {
+        width: 100%;
+    }
+   .sidebar
+{
+    width: 100%;
+   
+}
+}
+.conntent-sidecard:hover
+{
+    transform: translateX(10px);
+}
+.conntent-sidecard img
+{
+    width: 6rem;
+    margin-right: 1rem;
+   
+}
+
+.conntent-sidecard small
+{
+    font-size: 0.7em;
+}
+/* htis is my pecture */
+/* .sidebar.land-explan .h5
+{
+    margin-top: 1.5rem;
+    text-decoration: none;
+} */
+/* CONTENT WRAPPER CSS SECTION */
+
+/* FOOTER SOCIAL LINKE CSS SECTION */
+.footer-social-links
+{
+    padding: 1.5rem;
+    background-color: var(--danger);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.footer-social-links a
+{
+    text-decoration: none;
+    color: var(--ex-light-gray);
+    margin-right: 3rem;
+}
+/* FOOTER SOCIAL LINKE CSS SECTION */
+
+/* SITE FOOTER CSS SECTION */
+.site-footer
+{
+    background-color: var(--dark);
+}
+.footer-body
+{
+    /* border: 3px solid red; */
+    padding: 4rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.most-viewed-articales
+{
+    border: 2px solid darkblue;
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.most-viewed-articales .content-card
+{
+    color: var(--ex-light-gray);
+}
+.quick-links
+{
+    border: 3px solid white;
+    width: 15%;
+
+}
+.quick-links h4
+{
+    display: inline-block;
+    background-color: var(--danger);
+    color: var(--ex-light-gray);
+    border-radius: 1rem;
+    padding: 0.3rem 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.quick-links ul
+{
+    /* list-style: none; */
+    color: var(--ex-light-gray);
+    margin-left: 2.5rem;
+}
+
+.quick-links ul li
+{
+    line-height: 2rem;
+}
+
+.quick-links ul li a
+{
+    color: var(--ex-light-gray);
+}
+@media  screen and (max-width: 810px) 
+{
+    .most-viewed-articales
+    {
+        width: 100%;
+    }
+    .quick-links
+    {
+        width: 100%;
+   
+    }
+}
+.footer-footer
+{
+    background-color: black;
+    color: var(--ex-light-gray);
+    padding: 1rem;
+}
+.footer-footer main
+{
+    display: flex;
+    justify-content: space-between;
+}
+.footer-footer main p a
+{
+    color: var(--ex-light-gray);
+    /* text-decoration: none; */
+    font-weight: bold;
+
+}
+/* SITE FOOTER CSS SECTION */
+
+
+
+
+/* CONTACT PAGE SECTION */
+.contant-us-page
+{
+ margin: 3rem 0;
+ background-color: white;
+ padding: 2rem;
+ border-top: 4px solid var(--danger);
+ border-radius: 1rem 1rem 0 0 ;
+}
+.contant-us-page h2
+{
+    border-bottom: 2px solid var(--light-gray);
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+}
+
+.contant-us-page h4
+{
+    margin: 1rem 0;
+}
+.contant-us-page p
+{
+    text-align: justify;
+    line-height: 1.8rem;
+}
+.contant-us-page ul
+{
+    margin-left: 3rem;
+    margin-bottom: 3rem;
+}
+.contant-us-page ul li
+{
+    line-height: 2rem;
+}
+
+
+
+/* FORM CSS SECTION */
+.contact-form form .form-itms
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.form-gruop
+{
+    /* border: 2px solid red; */
+    width: 48%;
+    height: 4rem;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+}
+
+.contact-form form input , textarea
+{
+    width: 100%;
+    height: 100%;
+    border: 0;
+    outline: 0;
+    box-shadow: 2px 2px 3px var(--light-gray), -2px -2px 3px var(--light-gray);
+    border-radius: 0.3rem;
+    border-left: 3px solid var(--danger);
+     border-right: 2px solid var(--dark);
+     margin-top: 0.5rem;
+     padding: 0.5rem;
+}
+
+.contact-form form button
+{
+    border: 0;
+    outline: 0;
+    background-color: var(--dark);
+    color: var(--ex-light-gray);
+    padding: 0.5rem 1rem;
+    border-radius: 0.3rem;
+    font-weight: bold;
+    border-left: 2px solid var(--danger);
+    cursor: pointer;
+}
+
+.submit-button
+{
+    /* border: 2px solid red; */
+    text-align: right;
+}
+.contant-us-page .about-us img
+{
+    width: 10rem;
+    height: 12rem;
+    margin: 0.5rem 0;
+}
+/* FORM CSS SECTION */
+/* CONTACT PAGE SECTION */
+
+
+
+
+
+/* ARTICALS DETAILS CSS SECTION */
+.artical-detailes-main-body
+{
+    margin: 3rem 0;
+   display: flex;
+   justify-content: space-evenly;
+}
+.artical-details-body
+{
+    width: 50%;
+    
+}
+.all-about-articale
+{
+background-color: white;
+padding: 2rem;
+border-top: 5px solid var(--danger);
+}
+.articale-post-details
+{
+    margin: 0.8rem 0;
+}
+.articale-post-details small
+{
+    font-size: 1em;
+    margin-right: 2rem;
+}
+
+.articale-image img
+{
+    width: 100%;
+    margin-bottom: 1rem;
+}
+.all-about-articale h4
+{
+    margin: 0.6rem 0;
+    color: var(--danger);
+}
+.all-about-articale p
+{
+    line-height: 1.8rem;
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+.all-about-articale ul
+{
+    margin-left: 3rem;
+    margin-bottom: 1rem;
+}
+
+.all-about-articale ul li
+{
+    line-height: 1.8rem;
+}
+
+/* --------------------this is related articale----------------------- */
+
+.other-options
+{
+    /* border: 3px solid red; */
+    position: absolute;
+    top: -2.4rem;
+}
+.other-options #r-articales
+{
+    background-color: var(--danger);
+}
+.other-options #r-author
+{
+    background-color: var(--dark);
+}
+.other-options a
+{
+    text-decoration: none;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    color: var(--ex-light-gray);
+    border-radius: 0.5rem;
+}
+.related-articals
+{
+    background-color: white;
+    /* height: 3rem; */
+    margin-top: 4rem;
+    display: flex;
+    position: relative;
+    border-top: 3px solid var(--danger);
+}
+.related-articals .top-viewed-articale-card
+{
+    margin-right: 1rem;
+}
+/* --------------------this is related articale----------------------- */
+
+.category-articale
+{
+    /* border: 2px solid red; */
+    width: 25%;
+}
+.add img
+{
+    width: 100%;
+    /* padding: 1rem; */
+}
+.category-articale .conntent-sidecard
+{
+   width: 100%;
+   height: 100%;
+}
+.category-articale .conntent-sidecard img
+{
+    width: 8rem;
+    height: 7rem;
+}
+.category-articale-card h6
+{
+    background-color: var(--danger);
+    color: var(--ex-light-gray);
+    border-radius: 2rem;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    font-size: 0.8em;
+    margin-top: 2rem;
+}
+.top-viewed-articale
+{
+    /* border: 2px solid green; */
+    width: 15%;
+  
+}
+.top-viewed-articale-card
+{
+    text-align: center;
+    background-color: white;
+    padding: 0.5rem;
+    border-radius: 3px solid var(--danger);
+    margin-bottom: 1rem;
+    /* border-right: 3px solid var(--danger); */
+}
+.top-viewed-articale-card img
+{
+    width: 100%;
+}
+.top-viewed-articale-card p
+{
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+.images-n img
+{
+    width: 100%;
+    height: 100%;
+}
+/* ARTICALS DETAILS CSS SECTION */
